@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<style>
+    p{
+margin:0;
+    }
+    
+    
+    .home-no{
+        display:inline-block;
+        background-color: rgb(19, 135, 225);
+        color:white;
+        margin-right:12px;
+        border-radius:10px;
+        width:28px;
+        text-align: center;
+        }
+    .noti{ 
+          display:inline-block;
+            background-color: rgb(19, 135, 225);
+            color:white;
+            margin-right:12px;
+            width:15px;
+            border-radius:10px;
+             text-align: center;
+}
+.mess-no{  
+     display:inline-block;
+       background-color: rgb(19, 135, 225);
+       color:white; 
+       margin-right:12px;
+        width:15px;
+       border-radius:10px;
+        text-align: center;
+
+}
+.home{
+    margin-left:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.messages{
+ margin-left:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.notifications{
+ margin-left:12px;
+ display:flex;
+justify-content:space-between;
+align-items:center;
+}
+div{
+    font-family: 'Courier New', Courier, monospace;
+}
+.button-style{
+background-color: rgb(161, 82, 234);
+color:white;
+border-style: solid;
+border-color:white;
+border-width:1px;
+width:80px;
+margin-right:2px;
+}
+.homedown{
+font-weight:700;
+margin-left:10px;
+color:white;
+}
+
+
+
+
+.srt-img{
+width:40px;
+height:40px;
+border-radius:20px;
+
+
+}
+.all-3-row{
+margin-top:30px;
+display:flex;
+flex-direction:row;
+justify-content:space-between;
+
+}
+.name-etc-flex{
+background-color: blanchedalmond;
+
+}
+.oliver{
+font-weight:700;
+
+}
+</style>
+    </head>
+<body>
+<div style:"display:flex;="" flex-direction:column;="" border-style:solid;="" border-color:rgb(238,="" 227,="" 227);="" border-width:1px;="" height:100px;="" width:400px;="" justify-content:="" space-between;"="">
+
+    <div class="home">Home
+        <p class="home-no">14</p>
+    </div>
+    <div class="notifications">Notifications
+        <p class="noti">3</p>
+    </div>
+    <div class="messages">Messages
+        <p class="mess-no">5</p>
+    </div>
+</div>
+
+
+<div style:"display:flex;="" flex-direction:row;="" margin-top:="" 100px;="" background-color:="" rgb(161,="" 82,="" 234);="" justify-content:="" space-between;="" height:28px;="" align-items:center;"="">
+    <div class="homedown">Home</div>
+<div>
+<input type="text" placeholder="Search">
+
+</div>
+<div>
+<button class="button-style">Download</button>
+
+</div>
+next
+<div class="all-3-row">
+<div class="srt-img-div">
+    <img class="srt-img" src="12-exyeas.latest_files/bunny_9vGm.avif">
+</div>
+<div class="name-etc-flex">
+<div class="oliver">oliver</div>
+<div class="the-cat">the cat</div>
+<div class="popular">popular</div>
+</div>
+
+<div class="follow-button">
+    <button>Follow</button>
+</div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
