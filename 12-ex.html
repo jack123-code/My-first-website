@@ -2,6 +2,11 @@
 <html>
     <head>
 <style>
+    p{
+margin:0;
+    }
+    
+    
     .home-no{
         display:inline-block;
         background-color: rgb(19, 135, 225);
@@ -35,32 +40,81 @@
 display:flex;
 justify-content:space-between;
 align-items:center;
-flex:1;
 }
 .messages{
  margin-left:12px;
 display:flex;
 justify-content:space-between;
 align-items:center;
-flex:1;
 }
 .notifications{
  margin-left:12px;
  display:flex;
 justify-content:space-between;
 align-items:center;
+}
+div{
+    font-family: 'Courier New', Courier, monospace;
+}
+.button-style{
+background-color: rgb(161, 82, 234);
+color:white;
+border-style: solid;
+border-color:white;
+border-width:1px;
+width:80px;
+margin-right:2px;
+}
+.homedown{
+font-weight:700;
+margin-left:10px;
+color:white;
+}
+
+
+
+
+.srt-img{
+width:40px;
+height:40px;
+border-radius:20px;
+
+
+}
+.all-3-row{
+margin-top:30px;
+display:flex;
+flex-direction:row;
+justify-content:space-between;
+align-items:center;
+}
+.name-etc-flex{
+background-color: blanchedalmond;
+margin-left:12px;
 flex:1;
+
+}
+.oliver{
+font-weight:700;
+
+}
+.the-cat{
+    color:grey;
+}
+.popular{
+     color:grey;
 }
 </style>
     </head>
-<body>
+<body style="padding-bottom:1000px;"></body>
 <div style="display:flex;
 flex-direction:column;
 border-style:solid;
 border-color:rgb(238, 227, 227);
 border-width:1px;
-height:200px;
-width:400px;">
+height:100px;
+width:400px;
+justify-content: space-between;">
 
     <div class="home">Home
         <p class="home-no">14</p>
@@ -72,13 +126,57 @@ width:400px;">
         <p class="mess-no">5</p>
     </div>
 </div>
+</div>
 
-
-
-
-
-
+<div style="display:flex;
+flex-direction:row;
+margin-top: 100px;
+background-color: rgb(161, 82, 234);
+justify-content: space-between;
+height:28px;
+align-items:center;">
+    <div class="homedown">Home</div>
+<div>
+<input type="text"
+placeholder="Search">
 
 </div>
+<div>
+<button class="button-style">Download</button>
+</div>
+</div>
+</div>
+next
+<div>
+<div class="all-3-row">
+<div class="srt-img-div">
+    <img 
+    class="srt-img"
+    src="bunny.avif">
+</div>
+<div class="name-etc-flex">
+<div class="oliver">oliver</div>
+<div class="the-cat">the cat</div>
+<div class="popular">popular</div>
+</div>
+
+<div class="follow-button">
+    <button>Follow</button>
+</div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
 </body>
 </html>
